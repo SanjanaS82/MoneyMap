@@ -1,0 +1,18 @@
+# Virtual env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Data & artifacts (choose one)
+# If you WANT to include artifacts (small models) remove artifacts/ from ignore.
+artifacts/
+data/
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
